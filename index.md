@@ -12,4 +12,4 @@ This is an automatically generated documentation for **Elite**.
 
 
 ***
-> Automatically generated from source code comments on 2022-08-23 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+> Automatically generated from source code comments on 2022-08-24 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
